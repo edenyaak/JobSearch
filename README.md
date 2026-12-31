@@ -2,7 +2,7 @@
 
 A full-stack web app that helps you find jobs, check how well your CV matches each one, tailor your CV with AI, and track your applications.
 
-![Java CI with Maven](https://github.com/edenyaa/JobSearch/actions/workflows/maven.yml/badge.svg)
+![Java CI with Maven](https://github.com/edenyaak/JobSearch/actions/workflows/maven.yml/badge.svg)
 
 ## Features
 
@@ -36,7 +36,7 @@ A full-stack web app that helps you find jobs, check how well your CV matches ea
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/edenyaa/JobSearch.git
+git clone https://github.com/edenyaak/JobSearch.git
 cd JobSearch
 ```
 
